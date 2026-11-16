@@ -1,5 +1,7 @@
 # Changelog
 
+## [v0.6.1](https://github.com/yuya-takeyama/terraform-provider-slack/compare/v0.6.0...v0.6.1) - 2026-11-16
+
 ## [v0.9.0](https://github.com/sivchari/terraform-provider-slack/compare/v0.8.0...v0.9.0) - 2026-11-11
 
 - use Go 1.26 by @sivchari in https://github.com/sivchari/terraform-provider-slack/pull/25
